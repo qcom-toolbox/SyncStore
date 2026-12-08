@@ -42,3 +42,7 @@ Install the resulting `packages/*-legacy.deb` with Filza, or over SSH with `dpkg
 SyncStore reads the IPA's `Info.plist` with `unzip`, stages the IPA in `/var/mobile/Media/PublicStaging`, then installs it through the private `LSApplicationWorkspace` API. AppSync Unified makes `installd` accept the unsigned app. The app lives in `/Applications` and is signed with the MobileInstallation entitlements in `entitlements.plist`.
 
 Please don't use it for piracy.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
