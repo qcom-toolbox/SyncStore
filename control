@@ -1,0 +1,9 @@
+Package: com.local.syncstore
+Name: SyncStore
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: One-tap IPA installer powered by AppSync Unified.
+Maintainer: qcom-toolbox
+Author: qcom-toolbox
+Section: Utilities
+Depends: firmware (>= 8.0), unzip
